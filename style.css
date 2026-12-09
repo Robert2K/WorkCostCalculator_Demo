@@ -59,7 +59,7 @@ button:hover { filter: brightness(1.1); }
 
 :focus-visible { outline: 3px solid var(--kolor-glowny); outline-offset: 3px; }
 
-.wynik { margin: 1.5rem 0 0; font-size: 1.4rem; font-weight: 700; }
+.wynik { margin: 1.5rem 0 0; font-size: 1.4rem; font-weight: 700; white-space: pre-line; }
 .wynik:empty { display: none; }
 .wynik.blad { color: var(--blad); font-size: 1.1rem; }
 
